@@ -1,0 +1,2 @@
+# LifePlanner
+Gerenciar tarefas diárias
